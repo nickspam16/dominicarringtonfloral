@@ -18,37 +18,143 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Florist",
-  "name": "Domini Carrington Floral",
-  "alternateName": "Domini Carrington Floral Designs",
-  "url": "https://dominicarringtonfloral.com/",
-  "image": "https://dominicarringtonfloral.com/og.jpg",
-  "email": "hello@dominicarringtonfloral.com",
-  "telephone": "+13108662486",
-  "founder": { "@type": "Person", "name": "Domini Carrington" },
-  "address": { "@type": "PostalAddress", "addressLocality": "Santa Monica", "addressRegion": "CA", "addressCountry": "US" },
-  "areaServed": ["Santa Monica", "Los Angeles"],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Floral Services",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wedding florals" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Event and dinner-party florals" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Weekly arrangements for the home" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Large-scale floral installations" } }
-    ]
-  },
-  "sameAs": [
-    "https://www.instagram.com/dominicarringtonfloral",
-    "https://www.facebook.com/dominicoolflowers/",
-    "https://www.yelp.com/biz/domini-carrington-floral-designs-santa-monica"
-  ],
-  "priceRange": "$$$$"
+  "@graph": [
+    {
+      "@type": "Florist",
+      "@id": "https://dominicarringtonfloral.com/#florist",
+      "name": "Domini Carrington Floral",
+      "alternateName": "Domini Carrington Floral Designs",
+      "url": "https://dominicarringtonfloral.com/",
+      "image": [
+        "https://dominicarringtonfloral.com/01.jpg",
+        "https://dominicarringtonfloral.com/02.jpg",
+        "https://dominicarringtonfloral.com/09.jpg",
+        "https://dominicarringtonfloral.com/16.jpg",
+        "https://dominicarringtonfloral.com/27.jpg",
+        "https://dominicarringtonfloral.com/29.jpg"
+      ],
+      "email": "hello@dominicarringtonfloral.com",
+      "telephone": "+13108662486",
+      "founder": {
+        "@type": "Person",
+        "name": "Domini Carrington"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Santa Monica",
+        "addressRegion": "CA",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Santa Monica"
+        },
+        {
+          "@type": "Place",
+          "name": "Venice"
+        },
+        {
+          "@type": "Place",
+          "name": "Brentwood"
+        },
+        {
+          "@type": "Place",
+          "name": "Pacific Palisades"
+        },
+        {
+          "@type": "Place",
+          "name": "Bel Air"
+        },
+        {
+          "@type": "City",
+          "name": "Beverly Hills"
+        },
+        {
+          "@type": "City",
+          "name": "West Hollywood"
+        },
+        {
+          "@type": "City",
+          "name": "Malibu"
+        },
+        {
+          "@type": "City",
+          "name": "Los Angeles"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Floral Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Event and dinner-party florals"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Weekly arrangements for the home"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Wedding florals"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Large-scale floral installations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom flower delivery by advance order"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Edible tablescapes"
+            }
+          }
+        ]
+      },
+      "sameAs": [
+        "https://www.instagram.com/dominicarringtonfloral",
+        "https://www.facebook.com/dominicoolflowers/",
+        "https://www.yelp.com/biz/domini-carrington-floral-designs-santa-monica"
+      ],
+      "priceRange": "$$$$"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dominicarringtonfloral.com/#website",
+      "url": "https://dominicarringtonfloral.com/",
+      "name": "Domini Carrington Floral",
+      "publisher": {
+        "@id": "https://dominicarringtonfloral.com/#florist"
+      }
+    }
+  ]
 }
 </script>
+<link rel="preload" as="image" href="img/01-800.webp" imagesrcset="img/01-480.webp 480w, img/01-800.webp 800w, img/01-1200.webp 1200w" imagesizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet"></noscript>
 <style>
   :root{
     --ivory:#faf7f2;
@@ -125,28 +231,28 @@
 <main>
   <div class="grid">
     <!-- To add more photos: copy a tile line, drop the jpg in images/ -->
-    <div class="tile"><img src="01.jpg" alt="Peony and anemone arrangement in a white vase"></div>
-    <div class="tile"><img src="02.jpg" alt="Floral runner along a set dining table"></div>
-    <div class="tile"><img src="09.jpg" alt="Lilacs in a white vase"></div>
-    <div class="tile"><img src="18.jpg" alt="Coral ranunculus and sweet peas by the fireplace"></div>
-    <div class="tile"><img src="16.jpg" alt="A meadow of bud vases — cosmos, nigella, and scabiosa"></div>
-    <div class="tile"><img src="08.jpg" alt="Cream garden roses in a white vase"></div>
-    <div class="tile"><img src="06.jpg" alt="Garden roses and scented geranium on a sun porch"></div>
-    <div class="tile"><img src="25.jpg" alt="Crimson carnations in a silver bowl for the holidays"></div>
-    <div class="tile"><img src="10.jpg" alt="Sweet peas, campanula, and peonies on an antique chest"></div>
-    <div class="tile"><img src="29.jpg" alt="A harvest table styled for a garden gathering"></div>
-    <div class="tile"><img src="17.jpg" alt="Sweet peas, snapdragons, and ranunculus in a stone urn"></div>
-    <div class="tile"><img src="23.jpg" alt="Spring arrangements down a family table"></div>
-    <div class="tile"><img src="03.jpg" alt="Garden roses and sweet peas"></div>
-    <div class="tile"><img src="27.jpg" alt="An edible tablescape of heirloom vegetables, chard, and chive blossoms"></div>
-    <div class="tile"><img src="13.jpg" alt="Anemones and ranunculus, up close"></div>
-    <div class="tile"><img src="24.jpg" alt="Ruffled pansies in a stone planter"></div>
-    <div class="tile"><img src="12.jpg" alt="Butter ranunculus in a teal bud vase"></div>
-    <div class="tile"><img src="05.jpg" alt="Wildflower arrangement with sweet peas and geum"></div>
-    <div class="tile"><img src="11.jpg" alt="Ranunculus bud vases along a private dining table"></div>
-    <div class="tile"><img src="15.jpg" alt="Peonies, ranunculus, and lisianthus in full color"></div>
-    <div class="tile"><img src="14.jpg" alt="Zinnias and carnations from above"></div>
-    <div class="tile"><img src="04.jpg" alt="Hanging floral sphere among branches"></div>
+    <div class="tile"><img src="01.jpg" srcset="img/01-480.webp 480w, img/01-800.webp 800w, img/01-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1333" height="1600" loading="eager" fetchpriority="high" decoding="async" alt="Peony and anemone arrangement in a white vase"></div>
+    <div class="tile"><img src="02.jpg" srcset="img/02-480.webp 480w, img/02-800.webp 800w, img/02-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="eager" decoding="async" alt="Floral runner along a set dining table"></div>
+    <div class="tile"><img src="09.jpg" srcset="img/09-480.webp 480w, img/09-800.webp 800w, img/09-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1353" height="1600" loading="eager" decoding="async" alt="Lilacs in a white vase"></div>
+    <div class="tile"><img src="18.jpg" srcset="img/18-480.webp 480w, img/18-800.webp 800w, img/18-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Coral ranunculus and sweet peas by the fireplace"></div>
+    <div class="tile"><img src="16.jpg" srcset="img/16-480.webp 480w, img/16-800.webp 800w, img/16-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="A meadow of bud vases — cosmos, nigella, and scabiosa"></div>
+    <div class="tile"><img src="08.jpg" srcset="img/08-480.webp 480w, img/08-800.webp 800w, img/08-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Cream garden roses in a white vase"></div>
+    <div class="tile"><img src="06.jpg" srcset="img/06-480.webp 480w, img/06-800.webp 800w, img/06-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Garden roses and scented geranium on a sun porch"></div>
+    <div class="tile"><img src="25.jpg" srcset="img/25-480.webp 480w, img/25-800.webp 800w, img/25-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Crimson carnations in a silver bowl for the holidays"></div>
+    <div class="tile"><img src="10.jpg" srcset="img/10-480.webp 480w, img/10-800.webp 800w, img/10-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Sweet peas, campanula, and peonies on an antique chest"></div>
+    <div class="tile"><img src="29.jpg" srcset="img/29-480.webp 480w, img/29-800.webp 800w, img/29-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="A harvest table styled for a garden gathering"></div>
+    <div class="tile"><img src="17.jpg" srcset="img/17-480.webp 480w, img/17-800.webp 800w, img/17-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Sweet peas, snapdragons, and ranunculus in a stone urn"></div>
+    <div class="tile"><img src="23.jpg" srcset="img/23-480.webp 480w, img/23-739.webp 739w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="739" height="1600" loading="lazy" decoding="async" alt="Spring arrangements down a family table"></div>
+    <div class="tile"><img src="03.jpg" srcset="img/03-480.webp 480w, img/03-800.webp 800w, img/03-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Garden roses and sweet peas"></div>
+    <div class="tile"><img src="27.jpg" srcset="img/27-480.webp 480w, img/27-800.webp 800w, img/27-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="An edible tablescape of heirloom vegetables, chard, and chive blossoms"></div>
+    <div class="tile"><img src="13.jpg" srcset="img/13-480.webp 480w, img/13-800.webp 800w, img/13-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Anemones and ranunculus, up close"></div>
+    <div class="tile"><img src="24.jpg" srcset="img/24-480.webp 480w, img/24-800.webp 800w, img/24-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Ruffled pansies in a stone planter"></div>
+    <div class="tile"><img src="12.jpg" srcset="img/12-480.webp 480w, img/12-800.webp 800w, img/12-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Butter ranunculus in a teal bud vase"></div>
+    <div class="tile"><img src="05.jpg" srcset="img/05-480.webp 480w, img/05-800.webp 800w, img/05-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Wildflower arrangement with sweet peas and geum"></div>
+    <div class="tile"><img src="11.jpg" srcset="img/11-480.webp 480w, img/11-800.webp 800w, img/11-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1523" height="1600" loading="lazy" decoding="async" alt="Ranunculus bud vases along a private dining table"></div>
+    <div class="tile"><img src="15.jpg" srcset="img/15-480.webp 480w, img/15-800.webp 800w, img/15-1115.webp 1115w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1600" height="1394" loading="lazy" decoding="async" alt="Peonies, ranunculus, and lisianthus in full color"></div>
+    <div class="tile"><img src="14.jpg" srcset="img/14-480.webp 480w, img/14-800.webp 800w, img/14-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1488" height="1600" loading="lazy" decoding="async" alt="Zinnias and carnations from above"></div>
+    <div class="tile"><img src="04.jpg" srcset="img/04-480.webp 480w, img/04-800.webp 800w, img/04-1200.webp 1200w" sizes="(min-width:1200px) 369px, (min-width:992px) calc((100vw - 92px) / 3), (min-width:670px) calc((100vw - 70px) / 2), calc(100vw - 48px)" width="1200" height="1600" loading="lazy" decoding="async" alt="Hanging floral sphere among branches"></div>
   </div>
 </main>
 
@@ -186,7 +292,7 @@
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeLb(); });
 
   // Lazy-load any real photos automatically
-  document.querySelectorAll('.tile img').forEach(function(i){ i.loading='lazy'; });
+  document.querySelectorAll('.tile img').forEach(function(i){ if(!i.hasAttribute('loading')) i.loading='lazy'; });
 
 
   /* ---- First-party analytics (cookieless, anonymous) ----
